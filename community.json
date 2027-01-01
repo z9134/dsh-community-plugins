@@ -3290,7 +3290,7 @@
     "descriptionEn": "Local, auditable long-term memory with query-aware recall and a review gate for untrusted writes; credentials never enter recall. Ships hold-to-talk voice (offline streaming ASR, optional SenseVoice final pass, screenshots, barge-in; needs sherpa-onnx-node runtime plus local models fetched by mem_setup) and a desktop-pet bridge. Memory stays on disk (defaults to ~/.dsh/memory-core-data, not following a custom DSH_HOME unless dataDir or DSH_MEMORY_DATA_DIR is set). Network paths (all opt-in except spoken replies): cloud ASR uploads audio to api.deepseek.com (off by default; uploads using asr.apiKey or, if unset, the host's DEEPSEEK_API_KEY), mem_setup downloads models from hf-mirror.com (SHA-256 checked), the built-in parts installer reaches GitHub/npm and runs dsh plugin add/remove to edit the profile, SMTP/Feishu notifications, a two-way QQ bot bridge, and edge-tts online spoken replies, which are ON by default: within 5 minutes after a voice question the reply text is sent to Microsoft Edge TTS (turn off in the panel voice tab; playback relies on dsh-pet's @andresaya/edge-tts). Voice/screenshot/hotkey are Windows-only.",
     "repo": "https://github.com/z9134/dsh-sixlayer-memory",
     "npm": "dsh-sixlayer-memory",
-    "version": "2.21.3",
+    "version": "2.21.4",
     "category": "knowledge",
     "subcategory": "memory"
   },
